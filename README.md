@@ -27,8 +27,8 @@ I’m currently studying at **Brigham Young University–Idaho** and working as 
 
 ## 🚀 Projects and Work
 
-- **Sol Online** — Contributed to building a complete web application with Laravel, MySQL, and Svelte.  
-- **Wyntegrate** — Improved UI performance by 30% through optimized frontend components.  
+- **Sol Online** — Contributed to building a complete web application with Laravel, PHP, MySQL, Bootstrap, and Trello.  
+- **Wyntegrate** — Improved UI performance by 30% through optimized frontend components.
 - [PokeIndex](https://davidfernandes03.github.io/poke-index) — A Pokemon based website made for fun.
 
 ---
